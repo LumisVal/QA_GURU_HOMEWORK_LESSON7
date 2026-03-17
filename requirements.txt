@@ -1,0 +1,4 @@
+selene == 2.0.0rc8
+pytest == 9.0.2
+pypdf == 6.7.5
+openpyxl == 3.2.0b1
